@@ -3,9 +3,9 @@
 
 Quando duas ou mais fontes de luz estão presentes, a onda resultante envolverá a superposição de todas as ondas. Matematicamente, isso corresponde à soma algébrica das funções de onda, uma para cada fonte. Utilizaremos as palavras "superposição", "soma" e "interferência" para indicar essa situação.
 
-Em princípio, as funções de onda que serão consideradas corresponderão a ondas com periodicidade espacial e temporal. Serão ondas harmônicas, planas ou esféricas, com certo comprimento de onda e frequência. Em cada ponto do espaço, as funções de onda oscilarão como um seno ou cosseno, admitindo valores positivos ou negativos. Assim, a soma de várias funções de onda podem levar ao reforço ou ao cancelamento da oscilação local. Teremos, portanto, situações em que a interferência de duas fontes de luz levam à ausência de luz em certos pontos do espaço, ou mesmo em toda uma região.
+Em princípio, as funções de onda que serão consideradas corresponderão a ondas com periodicidade espacial e temporal. Serão ondas harmônicas planas ou esféricas, com certo comprimento de onda e frequência. Em cada ponto do espaço, as funções de onda oscilarão como um seno ou cosseno, admitindo valores positivos ou negativos. Assim, a soma de várias funções de onda podem levar ao reforço ou ao cancelamento da oscilação local. Teremos, portanto, situações em que a interferência de duas fontes de luz levam à ausência de luz em certos pontos do espaço, ou mesmo em toda uma região.
 
-As múltiplas fontes que serão consideradas podem corresponder, de fato, a diferentes fontes de ondas eletromagnéticas, ou podem ser as inúmeras frentes de ondas esféricas utilizadas no Princípio de Huygens para compreender a evolução temporal (propgação) de uma onda. A figura abaixo ilustra o Princípio de Huygens:
+As múltiplas fontes que serão consideradas podem corresponder, de fato, a diferentes fontes de ondas, ou podem ser as inúmeras frentes de ondas esféricas utilizadas no Princípio de Huygens para compreender a evolução temporal (propgação) de uma onda. A figura abaixo mostra uma situação experimental com ondas na água que é incompatível com a óptica geométrica e que manifesta o Princípio de Huygens:
 :::{figure} ./figures/interferenciaHuygens.png
 ---
 width: 300px
@@ -14,7 +14,7 @@ name: interferenciaHuygens
 Foto do comportamento de uma onda plana na água quando atinge um anteparo com uma pequena fenda.
 :::
 
-Neste contexto, o estudo da interferência abrange uma grande gama de fenômenos, incluindo os efeitos conhecidos como difração. Além disso, sua aplicação não está restrita às ondas eletromagnéticas, aplicando-se, por exemplo, para o som. As particularidades da natureza ondulatória serão relevantes quando os comportamentos dependerem da frequência, seja pela geometria do problema, seja pela dependência da velocidade de propagação na frequência (dispersão).
+Neste contexto, o estudo da interferência abrange uma grande gama de fenômenos, incluindo os efeitos conhecidos como difração. Além disso, sua aplicação não está restrita às ondas eletromagnéticas, aplicando-se, por exemplo, ao som. As particularidades da natureza ondulatória serão relevantes quando os comportamentos dependerem da frequência, seja pela geometria do problema, seja pela dependência da velocidade de propagação na frequência (dispersão).
 
 Os assuntos aqui tratados não podem ser abordados pela óptica geométrica. Isso ocorre porque a óptica geométrica se ocupa apenas da direção de propagação de raios. Efeitos que envolvem a fase da onda, bem como os desvios da propagação retilínea, precisam de outra abordagem.
 
@@ -147,21 +147,65 @@ Quando $\cos(\delta/2)$ for diferente de 1 ou -1, mas ainda próximo a esses val
 
 Na sequência, vamos explorar situações físicas importantes com diferentes origens para a diferença de fase e, portanto, diferentes padrões de interferência.
 
+
+### Difração através de uma fenda
+
+Neste experimento, luz de uma fonte distante atinge um anteparo em que foi feita uma fenda estreita, isto é, com espessura menor que o comprimento de onda da luz incidente. Pelo Princípio de Huygens, a fenda funciona como múltiplas fontes pontuais de ondas esféricas, como sugere a [](difracao1fendaestreita). 
+
+:::{figure} ./figures/difracao1fendaestreita.png
+---
+width: 250px
+name: difracao1fendaestreita
+---
+Luz monocromática atinge anteparo com uma fenda horizontal de espessura menor que o comprimento de onda da luz. Perceba as ondas planas chegando e as ondas esféricas emitidas. 
+:::
+
+Em um ponto de um anteparo, a intensidade maior ou menor da luz será consequência da interferência entre as ondas dessas múltiplas fontes, especialmente por conta da diferença de caminho.  O resultado observado no anteparo está mostrado na foto da [](difracao1fendaestreitafoto). Nela, observa-se uma franja central larga, mas também regiões sem luz, onde ocorre interferência destrutiva. Mais à frente, tentaremos fazer uma análise quantitativa desta situação para prever a localização destes mínimos de interferência.
+:::{figure} ./figures/difracao1fendaestreitafoto.jpg
+---
+width: 450px
+name: difracao1fendaestreitafoto
+---
+Como resultado da interferência, vê-se uma franja central larga, e outras menos intensas, separadas por regiões de interferência destrutiva. 
+:::
+
+A este tipo de fenômeno damos o nome de **difração**. Dizemos que a luz se difratou través da fenda. 
+
+A difração é um fenômeno de interferência resultante da sobreposição de múltiplas fontes pontuais esféricas emitidas, no contexto do Princípio de Huygens, quando a luz atinge uma abertura ou um obstáculo.
+
+Caso a fenda não fosse estreita, haveria interferência também entre múltiplas fontes pontuais ao longo da espessura da fenda, como ilustra a figura abaixo:
+:::{figure} ./figures/difracao1fendalarga.png
+---
+width: 250px
+name: difracao1fendalarga
+---
+Luz monocromática atinge anteparo com uma fenda horizontal de espessura comparável ou maior que o comprimento de onda da luz. Neste caso, há mais fontes pontuais interagindo. 
+:::
+Neste caso, o padrão de interferência seria mais complicado, como na foto da [](difracao1fendavariavelfoto).
+:::{figure} ./figures/difracao1fendavariavelfoto.png
+---
+width: 450px
+name: difracao1fendavariavelfoto
+---
+Mudança do padrão de difração através de uma única fenda quando se muda a largura fenda (indicada à direita). Quando a fenda é larga, a franja central se encurta pois surgem novas regiões de interferência destrutiva onde antes havia luz.
+:::
+
+
+
 ### Experimento da dupla fenda (Young)
 
-Neste experimento, luz de uma fonte distante atinge um anteparo em que foram feitas duas fendas idênticas separadas pela distância $d$. As fendas devem ser estreitas e longas, isto é, a espessura das fendas deve ser menor que o comprimento de onda da luz incidente. Já a largura da fenda, deve ser maior. A luz que atravessa as fendas gera um padrão de interferência em uma tela colocada à distância $L$ das fendas, como indica a figura.
-
-:::{figure} ./figures/interferenciaduplafendayoung.png
+Vamos considerar que a luz de uma fonte distante atinge um anteparo em que foram feitas **duas** fendas idênticas, separadas pela distância $d$. Agora, além da difração em cada fenda, haverá a interferência entre as ondas provenientes de uma fenda com as ondas provenientes da outra fenda. O resultado da interferência em um anteparo distante exibirá vários padrões como o da [](difracao1fendaestreitafoto), um paralelo ao outro, como sugere a [](interferenciaduplafendayoung).
+:::{figure} ./figures/interferenciaduplafendayoungfina.png
 ---
 width: 350px
 name: interferenciaduplafendayoung
 ---
-Perceba as ondas planas chegando e as ondas esféricas interferindo, gerando um padrão de interferência com franjas na tela.
+Luz monocromática atinge anteparo com duas fendas horizontais de espessura menor que o comprimento de onda da luz. Perceba as ondas planas chegando e as ondas esféricas interferindo, gerando um padrão de interferência com franjas na tela. 
 :::
 
-Pela distância da fonte, a onda atige o anteparo com frentes de onda praticamente planas. Pelo Princípio de Huygens, cada fenda fará com que o comportamento da onda seja equivalente à sobreposição (interferência) de muitas fontes pontuais diminutas, distribuidas ao longo da fenda. Como a frente de onda que atinge as fendas é tipo onda plana, todas as fontes diminutas nas duas fendas estarão em fase. A diferença de fase que se observará na sequência será devida à diferença de caminho.
+Como entender a formação desses múltiplos padrões? Para simplificar, vamos considerar que as fendas são estreitas. Pela distância da fonte, a onda atige o anteparo com frentes de onda praticamente planas. Cada fenda dará origem a muitas fontes pontuais diminutas, distribuidas ao longo de seu comprimento. Como a frente de onda que atinge as fendas é tipo onda plana, todas as fontes diminutas nas duas fendas estarão em fase. A diferença de fase que se observará na sequência será devida à diferença de caminho.
 
-Vamos considerar o efeito da interferência de duas fontes diminutas localizadas em um mesmo plano perpendicular às fendas. Qual será a fase da onda em um ponto de altura $y$ (em relação à altura do ponto médio entre as fendas)? Pela figura, vemos que a diferença de caminho é $d\sin\theta$, com $\tan \theta = y/L$. 
+Vamos considerar o efeito da interferência de duas fontes diminutas localizadas em um mesmo plano perpendicular às fendas. Qual será a fase da onda em um ponto de altura $y$ (em relação à altura do ponto médio entre as fendas)? Pela figura, vemos que a diferença de caminho é $d\sin\theta$, com $\tan \theta = y/L$, sendo $L$ a distância das fendas ao anteparo de projeção. 
 :::{figure} ./figures/interferenciaduplafendayoung2.png
 ---
 width: 600px
@@ -208,7 +252,13 @@ Acima, o resultado do experimento da dupla fenda para a luz branca. Observam-se 
 
 ### Interferência em lâminas delgadas 
 
+Antes de entrarmos numa análise mais quantitativa da difração, vamos analisar um outro fenômeno de interferência. Trata-se da incidência da luz em lâminas delgadas (finas). Vamos considerar que a luz se propaga no ar e incide com ângulo de incidência $\theta_1$ em um meio de material de índice de refração $n$. 
 
+Sabemos que haverá uma onda refletida e outra transmitida. Como o índice de refração da lâmina $(n)$ é maior que o índice de refração do ar $(n_0=1)$ a onda refletida adquirirá uma defasagem de $\pi (180^\circ)$ na reflexão. 
+
+A onda transmitida, por sua vez, sofrerá reflexão ao atingir a outra extremidade da lâmina, e haverá uma onda transmitida para o ar. Haverá múltiplas reflexões e transmissões dentro da lâmina. Neste caso, as ondas refletidas não adquirirão a fase $\pi$ uma vez que isso só ocorre na interface quando a onda vem de um meio menos refringente para um meio mais refringente.
+
+A [](interferencialaminadelgada) exibe a geometria do problema.
 
 :::{figure} ./figures/interferencialaminadelgada.png
 ---
@@ -285,3 +335,7 @@ A capacidade de um interferômetro em diferenciar dois comprimentos de onda pró
 ### Coerência da radiação
 
 ## Padrão de difração por uma fenda
+
+#### Perguntas conceituais
+
+Explique em palavras o que é o Princípio de Huygens.
