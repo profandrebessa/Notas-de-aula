@@ -116,13 +116,13 @@ y(x,t) = 2A \,\cos (\delta/2)\,\sin (kx -\omega t + \delta/2)\;,
 A equação [](auxsomaseno3) está indicando que $y(x,t)$ é uma onda harmônica com amplitude $2A\,\cos(\delta/2)$ e constante de fase $\delta/2$. 
 
 Uma quantidede importante nas medidas de fenômenos ondulatórios é a **intensidade**. Ela corresponde à energia média por unidade de área. Vamos relacionar a intensidade da onda resultante ($I$) com a intensidade das ondas individuais ($I_0$). Como a intensidade é proporcional ao quadrado da amplitude, teremos o seguinte resultado:
-\begin{equation}\label{auxsomaseno3}
+\begin{equation}\label{eqIsobreI0}
 \frac{I}{I_0} = 4\,\cos^2 (\delta/2);.
 \end{equation} 
 
 A intensidade da superposição depende da defasagem $\delta$ entre as ondas originais. Se $\delta$ é igual a $\pi$, teremos
 $2A\,\cos(\delta/2) = 0$, pois $\cos (\pi/2) = 0$. Neste caso, teremos:
-\begin{equation}\label{auxsomaseno3}
+\begin{equation}\label{auxsomaseno4}
 y(x,t) = y_1(x,t) + y_2(x,t) \;=\;0\;,\;\;\; \forall x,t.
 \end{equation} 
 Essa é uma característica marcante dos fenômenos ondulatórios: a superposição
@@ -326,15 +326,135 @@ name: interferencialaminasdelgadasborboleta
 As asas de algumas borboletas têm várias camadas de lâminas que dão a coloração das asas.
 :::
 
-### O princípio dos interferômetros
-
-Na seção anterior, para um dado comprimento de onda, estudamos as espessuras de lâminas que correspondiam a interferência construtiva ou destrutiva. Podemos usar as relações obtidas para, a partir de uma lâmina com espessura $d$ conhecida, medir comprimentos de onda ou diferenças de caminho óptico.
-
-A capacidade de um interferômetro em diferenciar dois comprimentos de onda próximos depende da nítida separação entre duas franjas de interferência consecutivas. Usando interferômetros foi possível caracterizar a estrutura fina e hiperfina do espectro dos elementos químicos.  
-
 ### Coerência da radiação
 
-## Padrão de difração por uma fenda
+Padrões de interferência construtiva e destrutiva não são encontrados facilmente no dia-a-dia. Por exemplo, quando ligamos duas lâmpadas em uma sala, o que vemos nas paredes é um resultado homogêneo. Isso não está relacionado ao pequeno comprimento de onda da luz visível. A explicação está nas características do espectro de emissão da fonte.
+
+Vimos que as fontes de ondas eletromagnéticas são as emissões atômicas e a emissão relacionada à desaceleração das cargas elétricas. Em seu movimento errático, um elétron sofre grandes acelerações entre duas colisões. Cada processo desses é seguido da emissão de um pulso de ondas eletromagnéticas. Isso ocorre, por exemplo, nas antigas lâmpadas de filamento, onde a luz era o resultado da emissão de uma grande quantidade de pacotes sucessivos, gerados de forma aleatória pelos elétrons no filamento. Essa onda resultante não é uma onda harmônica, uma vez que:
+- os pulsos começam em instantes diferentes.
+- as fases dos pulsos são aleatórias.
+- cada pulso dura um pequeno intervalo de tempo.
+
+Assim, tudo se passa como se houvesse a sobreposição de todas as fases possíveis. Vimos na discussão da equação [](eqIsobreI0) que a intensidade da superposição de duas ondas harmônicas era dada por $I = 4I_0\,\cos^2(\delta/2)$. Se a fase $\delta$ é aleatória, teremos para a média da intensidade:
+\begin{equation}
+<I> = 4I_0\,<\cos^2(\delta/2)>  = 2\,I_0.
+\end{equation}
+Reproduzimos, assim o resultado observado normalmente: a intensidade da sobreposição de duas fontes de intensidade $I_0$ é o dobro da intensidade de cada fonte. 
+
+Para que possamos observar padrões de interferência, é preciso que as ondas que interferem possuam uma fase bem definida. A essa propriedade damos o nome de **coerência**. 
+
+Luz coerente pode ser obtida por meio de fontes que emitem de forma coerente, como os *lasers*. Nesse tipo de fonte, os elétrons são forçados a ocuparem um mesmo nível elevado de energia dos átomos. Um mecanismo de emissão estimulada leva à produção de fótons (partículas de luz) com frequência e fase bem definidos.
+
+No caso da lâmpada incandescente, a radiação emitida por um elétron é coerente até que ele colida. A questão é que, pela extensão da fonte, mesmo neste pequeno intervalo de tempo a não coerência prevalece, pela emissão dos elétrons em ourtas partes da fonte. A não coerência de fontes extensas pode ser reduzida observando-se apenas uma pequena região angular da fonte. Isso pode ser feito por meio de um pequeno orifício ou simplesmente aumentando a distância até a fonte. Nessas condições, a geometria da observação seleciona uma região efetivamente menor da fonte emissora, aumentando a correlação entre as ondas que chegam ao observador. 
+
+Esse procedimento foi feito por Young em sua experiência da dupla fenda: a luz de uma fonte externa (luz solar) passava primeiro através de uma fenda estreita. O efeito desse procedimento era selecionar uma pequena região da fonte externa, aumentando a coerência da radiação antes de seguir para as duas fendas. 
+
+### O princípio dos interferômetros
+
+No estudo da interferência com lâminas, para um dado comprimento de onda, estudamos as espessuras de lâminas que correspondiam a interferência construtiva ou destrutiva. Podemos usar as relações obtidas para, a partir de uma lâmina com espessura $d$ conhecida, medir deslocamentos, comprimentos de onda ou índices de refração. Ou seja, utilizamos o resultado da interferência para inferir propriedades. Equipamentos que se baseiam neste princípio são chamados de **interferômetros**.  Usando interferômetros foi possível caracterizar a estrutura fina e hiperfina do espectro dos elementos químicos.  
+
+Um tipo particular é o interferômetro de Michelson. Nele, um feixe de luz coerente é dividido, usando um espelho divisor de feixes, em dois caminhos distintos. Após percorrerem trajetórias diferentes, os feixes são recombinados e interferem entre si. A intensidade observada depende da diferença de caminho óptico entre os dois feixes. 
+
+:::{figure} ./figures/Interferometrodemic.png
+---
+width: 400px
+name: interferometrodemic   
+---
+Esquema do interferômetro de Michelson.  
+:::
+
+## Padrão de difração por uma fenda 
+
+Os cálculos para obtenção das figuras de difração são bastante difíceis. O que vamos fazer aqui é um cálculo aproximado na situação simplificada de uma fenda de espessura $a$.
+
+Vimos que quando a luz difrata por uma fenda estreita, produz-se sobre um anteparo distante um padrão de difração como mostrado na figura abaixo, juntamente com um gráfico que modela a variação da intensidade:
+:::{figure} ./figures/difracaofotoplot.png
+---
+width: 500px
+name: difracaofotoplot
+---
+Figura de difração (anteparo distante) através de fenda simples e respectivo gráfico da modelagem da intensidade.  
+:::
+Perceba que, pela modelagem, os mínimos de intensidade acontecem quando 
+\begin{equation}\label{eq:difracaocondicaominimos}
+a\sin\theta = m\lambda. 
+\end{equation}
+
+Antes de seguirmos na análise, perceba que a largura do máximo central é limitada pela posição do primeio mínimo de interferência. Quando a espessura $a$ da fenda é muito maior que $\lambda$, o ângulo é pequeno e a figura de difração se assemelha ao que prevê a óptica geométrica. Por outro lado, quando $a$ é da ordem de $\lambda$, o máximo central ocupa uma região muito maior. 
+
+Agora vamos tentar justificar quantitativamente a relação [](eq:difracaocondicaominimos). Para isso, vamos considerar que há $N$ fontes pontuais igualmente espaçadas (no espírito do Princípio de Huygens), como sugere a figura:
+:::{figure} ./figures/difracaoNfontes.png
+---
+width: 250px
+name: difracaoNfontes
+---
+Fenda com N fontes equidistantes.  
+:::
+
+A ideia é pensar as $N$ fontes em duas partes: $N/2$ fontes acima e $N/2$ fontes abaixo. Cada fonte de um conjunto tem uma fonte correspondente localizada a uma distância $a/2$ abaixo. 
+
+Se a diferença de caminho entre os pares de fontes corresponder a $\lambda/2$, teremos a primeira condição de interferência destrutiva. Considerando que o anteparo está longe, a diferença de caminho entre as ondas do par é $\Delta r = (a/2)\sin\theta$. Assim, a condição de interferência destrutiva é 
+\begin{equation}
+\frac{a}{2}\sin \theta = \frac{\lambda}{2}\,,
+\end{equation}
+de modo que 
+\begin{equation}
+a\sin \theta = \lambda\,.
+\end{equation}
+Explicamos, portanto, o primeiro mínimo $(m=0)$ da [](eq:difracaocondicaominimos). 
+
+Se dividirmos o conjunto das $N$ fontes em 4 subconjuntos de fontes cuja distância agora é $a/4$. Haverá interferência destrutiva entre as duas fontes de cima e também entre as duas respectivas de baixo se $\Delta r = (a/4)\sin\theta = \lambda/2$, ou seja, se $a\sin\theta = 2\lambda$. 
+
+Repetindo o argumento para $6, 8, 10, \ldots$ divisões das $N$ fontes, obtamos a condição [](eq:difracaocondicaominimos).
+
+Os argumentos simples usados nesta seção permitiram obter os ângulos para os quais a interferência era completamente destrutiva. Utilizando-se fasores, os mesmos que usamos para resolver o circuito RLC com corrente alternada, pode-se mostrar que a intensidade em função do ângulo é dada pela relação:
+\begin{equation}
+I = 4I_0\bigg(\frac{\sin \phi/2}{\phi/2}\bigg)^2\,,
+\end{equation}
+onde $\phi = 2\pi a\sin\theta/\lambda$.
+
+## Difração de Fraunhofer e de Fresnel
+
+Os padrões de interferência e difração que temos analisado têm considerado que o anteparo onde se observa o padrão está localizado a uma distância grande comparado às dimensões geométricas do problema (como a largura ou a distância entre as fendas). Dizemos que são padrões de **Fraunhofer**.
+Os padrões mudam bastante de aspecto quando o anteparo se aproximada do objeto que difrata a luz. Nas proximidades do objeto, o padrão é chamado de padrão de **Fresnell**. Como não podemos mais usar que os raios chegam paralelos ao anteparo, as figuras de difração de Frensel são muito mais difíceis de serem calculadas.
+
+A figura abaixo traz uma representação de como um pico de intensidade da difração por fenda simples muda à medida em que se aproxima da fenda:
+:::{figure} ./figures/difracaofraunfresnel.png
+---
+width: 550px
+name: difracaofraunfresnel
+---
+À esquerda: o padrão de Fraunhofer para uma fenda simples. À direita: o respectivo padrão de Fresnel. Da esquerda para a direita, a transição, ao aproximar-se o anteparo da fenda.  
+:::
+
+### Difração de Fresnel de um disco opaco
+
+Quando a luz contorna um disco opaco que se apresenta como obstáculo, como sugere a [](difracaodiscoopaco), como é o padrão de Fresnel?
+:::{figure} ./figures/difracaodiscoopaco.png
+---
+width: 350px
+name: difracaodiscoopaco
+
+---
+Como é o padrão de difração de Frensel quando a luz se difrata através de um disco opaco?  
+:::
+
+É possível fazer os cálculos. Como são bem elaborados, não o faremos aqui. O que se observa é a existência de regiões concêntricas de interferência destrutiva. Além disso, a teoria prevê algo não intuitivo: o ponto central, atrás do disco, deve ser um ponto de interferência construtiva: todas as pequenas fontes de ondas circulares previstas pelo Princípio de Huygens percorrem o mesmo caminho desde o entorno do disco até o ponto no eixo do círculo. Historicamente, isso gerou dúvidas e escárnio sobre a teoria ondulatória da luz, proposta por Fresnel. No entento, Frensnel fez o experimento e demonstrou que, de fato, o padrão de difração apresenta esse ponto luminoso ao centro, como indica a figura [](difracaofresneldiscoopaco).
+
+:::{figure} ./figures/difracaofresneldiscoopaco.png
+---
+width: 250px
+name: difracaofresneldiscoopaco
+---
+Figura de difração de Frensel de disco opaco, com nítido ponto iluminado ao centro.  
+:::
+
+### Difração de Fresnel por uma abertura circular
+
+
+
+
+
 
 #### Perguntas conceituais
 
