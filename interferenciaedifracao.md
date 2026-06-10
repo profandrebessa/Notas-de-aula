@@ -320,7 +320,7 @@ Nos anéis de Newton, as regiões de igual espessura são anéis.
 Outros exemplos de interferência de lâminas delgadas são as manchas de óleo sobre o asfalto molhado, a plumagem das asas de beija-flores e das asas das borboletas. As asas desses animais têm 
 :::{figure} ./figures/interferencialaminasdelgadasborboleta.png
 ---
-width: 700px
+width: 600px
 name: interferencialaminasdelgadasborboleta
 ---
 As asas de algumas borboletas têm várias camadas de lâminas que dão a coloração das asas.
@@ -451,11 +451,75 @@ Figura de difração de Frensel de disco opaco, com nítido ponto iluminado ao c
 
 ### Difração de Fresnel por uma abertura circular
 
+Considere agora uma tela com uma abertura (fenda) circular de diâmetro $D$. Uma fonte pontual coerente ilumina o anteparo, como mostra a figura abaixo. 
+:::{figure} ./figures/difracaoaberturacircular1.png
+---
+width: 550px
+name: difracaoaberturacircular1
+
+---
+Como é o padrão de difração de Frensel quando a luz se difrata através de uma abertura circular?  
+:::
+
+O resultado experimental é exibido na figura a seguir:
+:::{figure} ./figures/difracaoaberturacircular0.png
+---
+width: 250px
+name: difracaoaberturacircular
+
+---
+Figura de difração da luz de uma fonte através de uma abertura circular distante.  
+:::
+
+É possível fazer os cálculos e mostrar que o ângulo para o qual haverá o primeiro mínimo de interferência é tal que:
+\begin{equation}
+\sin \theta = 1,22 \frac{\lambda}{D}.
+\end{equation}
+Em muitas aplicações esse ângulo será pequeno, de modo que poderemos utilizar a aproximação $\sin\theta \approx \theta$, obtendo:
+\begin{equation}
+\theta \approx 1,22 \frac{\lambda}{D}.
+\end{equation}
+Perceba que se o diâmetro da abertura é pequeno comparado ao comprimento de onda, o disco central definirá um ângulo grande. Isso pode limitar a observação de fontes pontuais próximas, como estrelas vistas através de um telescópio. 
+
+#### Poder de resolução
+
+O que acontece quando há duas fontes pontuais? A figura abaixo traz duas imagens da difração através de uma abertura.  
 
 
+A geometria do problema está mostrada na figura a seguir:
+:::{figure} ./figures/difracaoresolucao1.png
+---
+width: 550px
+name: difracaoresolucao1
+---
+Geometria do problema da difração da luz de duas fontes pontuais através de uma abertura circular.  
+:::
+Se o ângulo $\alpha$ é bem maior que $1,22 \lambda/D$, as iamgens das duas fontes não se sobrepõem e elas não são confundidas. O critério para conseguir distinguir duas fontes quando vistas através de uma abertura é chamado de **poder de resolução**. O **critério de Rayleigh** usado para calcular o poder de resolução de uma abertura $D$ para luz de comprimento de onda $\lambda$ é:
+\begin{equation}
+\alpha > 1,22\frac{\lambda}{D}\,.
+\end{equation}
+O poder de resolução de um telescópio ou um micrioscópio é uma propriedade muito importante. Telescópios utilizam grandes aberturas por dois motivos: receber muita luz e aumentar o poder de resolução. Microscópios eletrônicos utilizam elétrons para produzir as imagens. O comprimento de onda dos elétrons é muitíssimo menor do que da luz visível, o que aumenta enormemente o poder de resolução.
 
+### Redes de difração
 
+Redes de difração correspondem a uma rede periódica de centros difratores (fendas ou anteparos). A figura de difração, com seus máximos e mínimos de interferência, trarão informações sobre a estrutura da rede. 
 
-#### Perguntas conceituais
+Redes de difração artificiais são construídas com milhares de fendas por milímetro! O resultado é que os picos de intensidade são muito estreitos, o que dá um grande poder de resolução para, por exemplo, separar comprimentos de onda e medi-los om precisão.
+:::{figure} ./figures/difracaorede1.png
+---
+width: 350px
+name: difracaorede1
+---
+Quando luz de diferentes comprimentos de onda passam em uma rede de difração, a figura de difração em um anteparo distante exibe máximos estreitos em diferentes posições, a depender de $\lambda$.
+:::
+A estrutura cristalina dos materiais sólidos funciona como redes de difração naturais. Diferentes arranjos cristalinos (cúbico, hexagonal, etc) produzem figuras diferentes, o que permite a caracterização do material. 
 
-Explique em palavras o que é o Princípio de Huygens.
+:::{figure} ./figures/difracaocristalhexagonal.png
+---
+width: 350px
+name: difracaocristalhexagonal
+---
+Figura de difração de cristal com estrutura hexagonal.
+:::
+Os antigos CDs são redes de difração simples que podem ser utilizadas para se estudar o espectro da luz.Veja, por exemplo, este [link](https://www.xciencia.org/2023/06/14/espectroscopio-de-papelao/).
+
