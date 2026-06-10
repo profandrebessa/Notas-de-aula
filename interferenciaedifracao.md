@@ -484,7 +484,13 @@ Perceba que se o diâmetro da abertura é pequeno comparado ao comprimento de on
 #### Poder de resolução
 
 O que acontece quando há duas fontes pontuais? A figura abaixo traz duas imagens da difração através de uma abertura.  
-
+:::{figure} ./figures/difracaoresolucao2.png
+---
+width: 550px
+name: difracaoresolucao2
+---
+Imagem de duas fontes difratada através de uma única abertura. Na imagem da esquerda, ainda se distinguem as duas fontes. Na da direita, as imagens se confundem. 
+:::
 
 A geometria do problema está mostrada na figura a seguir:
 :::{figure} ./figures/difracaoresolucao1.png
